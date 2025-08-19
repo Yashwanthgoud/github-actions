@@ -7,5 +7,5 @@ jobs:
       - name: Print greetings
         run: echo "Hello world"
       - name: Print goodbye
-        run : eco " Done -bye"
+        run : echo " Done -bye"
     
